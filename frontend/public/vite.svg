@@ -1,0 +1,24 @@
+<svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Outer glow circle -->
+  <circle cx="90" cy="90" r="70" fill="rgba(255,255,255,0.12)" stroke="white" stroke-width="4"></circle>
+
+  <!-- Gift box -->
+  <rect x="55" y="80" width="70" height="55" rx="8" fill="#D62828" stroke="white" stroke-width="4"></rect>
+  <rect x="55" y="80" width="70" height="20" fill="#B81F1F"></rect>
+  <rect x="85" y="80" width="10" height="55" fill="#FFD966"></rect>
+
+  <!-- Gift ribbon bow -->
+  <path d="M90 70 C70 60, 70 40, 90 45 C110 40, 110 60, 90 70Z" fill="#FFD966" stroke="white" stroke-width="3"></path>
+  <path d="M90 70 C110 60, 110 40, 90 45 C70 40, 70 60, 90 70Z" fill="#FFD966" stroke="white" stroke-width="3"></path>
+
+  <!-- Santa hat -->
+  <path d="M55 70 Q90 20 125 70 Z" fill="#D62828" stroke="white" stroke-width="4"></path>
+  <circle cx="125" cy="75" r="10" fill="white"></circle>
+
+  <!-- Snowflakes -->
+  <circle cx="40" cy="40" r="4" fill="white"></circle>
+  <circle cx="140" cy="40" r="3" fill="white"></circle>
+  <circle cx="155" cy="90" r="3" fill="white"></circle>
+  <circle cx="30" cy="95" r="3" fill="white"></circle>
+
+</svg>

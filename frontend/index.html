@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Secret Santa</title>
+  </head>
+  <body>
+    <div id="root"></div>
+
+    <script type="module" src="/src/main.jsx"></script>
+
+    <!-- Realistic Snowfall via JS -->
+    <script>
+      function createSnowflake() {
+        const snowflake = document.createElement("div");
+        snowflake.classList.add("snowflake");
+        snowflake.textContent = "❄";
+
+        const size = Math.random() * 20 + 10;
+        snowflake.style.fontSize = size + "px";
+
+        snowflake.style.left = Math.random() * 100 + "vw";
+
+        const fallDuration = Math.random() * 5 + 5;
+        snowflake.style.animationDuration = fallDuration + "s";
+
+        snowflake.style.animationDelay = Math.random() * 5 + "s";
+
+        document.body.appendChild(snowflake);
+
+        setTimeout(() => {
+          snowflake.remove();
+        }, fallDuration * 1000);
+      }
+
+      setInterval(createSnowflake, 150);
+    </script>
+  </body>
+</html>
